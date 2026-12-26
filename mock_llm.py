@@ -35,15 +35,15 @@ def _fault(ticket_id):
     """Which mistake the model makes on its first attempt for this ticket (None = no mistake)."""
     n = int(ticket_id[1:])
     if n % 41 == 13:
-        return "prose"  # never produces JSON, on any attempt
+        return "prose"          # never produces JSON, on any attempt
     if n % 10 == 3:
-        return "fence"  # wraps the JSON in a markdown code fence
+        return "fence"          # wraps the JSON in a markdown code fence
     if n % 17 == 5:
-        return "bad_urgency"  # urgency = "high", which is not an allowed value
+        return "bad_urgency"    # urgency = "high", which is not an allowed value
     if n % 23 == 7:
-        return "missing_key"  # leaves out the urgency key
+        return "missing_key"    # leaves out the urgency key
     if n % 29 == 11:
-        return "amount_text"  # amount_inr as a string such as "INR 800"
+        return "amount_text"    # amount_inr as a string such as "INR 800"
     return None
 
 

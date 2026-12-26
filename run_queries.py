@@ -1,5 +1,5 @@
 """Run every named query in queries.sql against data/care.db and write outputs/sql_<name>.csv.
-Provided verbatim. Usage: python run_queries.py"""
+Provided verbatim. Usage:  python run_queries.py"""
 import os
 import re
 import sqlite3
